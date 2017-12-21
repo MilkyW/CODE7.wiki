@@ -11,7 +11,7 @@
 加入刘泽宇方案中提出的用户发布与用户反馈功能（点赞、评分和评论），同时应向发布者追踪提示最新互动（点赞、评论）。
 
 ### 开发环境
-react+boolstrap+npm+yeoman
+react+boolstrap+npm@5.3+node@8.1.4+yeoman
 
 【已过期】请大家通过folk主项目到自己的GitHub，然后在自己的项目里多次push，完成后到主项目申请pull request的方式进行推进和合并。
 
