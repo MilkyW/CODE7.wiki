@@ -12,6 +12,7 @@
 
 ### 开发环境
 react+boolstrap+npm+yeoman
+
 请大家通过folk主项目到自己的GitHub，然后在自己的项目里多次push，完成后到主项目申请pull request的方式进行推进和合并。
 
 ### 页面分工
