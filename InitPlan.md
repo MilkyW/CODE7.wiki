@@ -13,7 +13,9 @@
 ### 开发环境
 react+boolstrap+npm+yeoman
 
-请大家通过folk主项目到自己的GitHub，然后在自己的项目里多次push，完成后到主项目申请pull request的方式进行推进和合并。
+【已过期】请大家通过folk主项目到自己的GitHub，然后在自己的项目里多次push，完成后到主项目申请pull request的方式进行推进和合并。
+
+【最新】按照任爹在12.20周三下午课上的最新要求，改成在本项目（MilkyW/CODE7）下，以将要完成的功能要求为名从master新建分支，并在完成后合并到master。
 
 ### 页面分工
 >ddl：2017/12/18 Mon. 15：59
