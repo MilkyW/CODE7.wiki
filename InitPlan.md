@@ -60,7 +60,7 @@ react+boolstrap+npm@5.3+node@8.1.4+yeoman
 #### 教程展示页面
 >负责人：吴幸融
 
-![网络教程关系设想](https://github.com/MilkyW/CODE7/blob/master/src/%E7%BD%91%E7%BB%9C%E6%95%99%E7%A8%8B%E5%85%B3%E7%B3%BB%E8%AE%BE%E6%83%B3.png?raw=true)
+![网络教程关系设想](https://github.com/MilkyW/CODE7/blob/master/log/src/%E7%BD%91%E7%BB%9C%E6%95%99%E7%A8%8B%E5%85%B3%E7%B3%BB%E8%AE%BE%E6%83%B3.png?raw=true)
 
 显示教程标题，点赞数，评分，发布者，发布日期，更新日期，关键词，完整简介。
 
